@@ -1,0 +1,2 @@
+- Make incremental commits with clear messages.
+- Run tests before pushing.
